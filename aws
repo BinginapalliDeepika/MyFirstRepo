@@ -1,0 +1,17 @@
+AWS is a cloud computing platform provided by Amazon.
+
+Important AWS Services:
+
+- EC2: Virtual servers in the cloud.
+- S3: Object storage service.
+- IAM: Identity and access management.
+- VPC: Virtual private cloud networking.
+- RDS: Managed relational database service.
+- Lambda: Serverless computing.
+- CloudWatch: Monitoring and logging.
+
+Uses:
+- Hosting websites and applications.
+- Storing files and backups.
+- Running virtual machines.
+- Deploying applications.

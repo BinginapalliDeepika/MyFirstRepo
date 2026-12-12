@@ -1,0 +1,18 @@
+GCP is a cloud computing platform provided by Google.
+
+Important GCP Services:
+
+- Compute Engine: Virtual machines.
+- Cloud Storage: Object storage.
+- IAM: Identity and access management.
+- VPC: Virtual private cloud networking.
+- Cloud SQL: Managed relational database.
+- Cloud Functions: Serverless functions.
+- Cloud Monitoring: Monitoring services.
+
+Uses:
+- Hosting applications.
+- Data analytics.
+- Machine learning.
+- Cloud storage.
+- Application deployment.

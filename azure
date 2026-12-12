@@ -1,0 +1,17 @@
+Azure is a cloud computing platform provided by Microsoft.
+
+Important Azure Services:
+
+- Azure Virtual Machines: Cloud-based virtual servers.
+- Azure Blob Storage: Object storage.
+- Azure Active Directory (Microsoft Entra ID): Identity management.
+- Azure Virtual Network: Network connectivity.
+- Azure SQL Database: Managed database.
+- Azure Functions: Serverless computing.
+- Azure Monitor: Monitoring services.
+
+Uses:
+- Application development.
+- Website hosting.
+- Data storage.
+- Enterprise cloud solutions.
